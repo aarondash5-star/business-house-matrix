@@ -25,3 +25,7 @@ Scoped canonical rule: https://github.com/karanzing1992/engagement-core/blob/mai
 ## Other standing rules
 
 Reuse working existing implementations before creating replacements; keep private Pine source and protected TradingView charts outside Matrix public code and browser adapters; no uncontrolled native GUI write tools, public publishing, spending, broker actions, production alerts or live trading. Use signed source identity, narrow scope, single-writer receipts and explicit evidence for claims. Do not promote Pine Gold Phase 3 to CERTIFIED while gates remain unverified.
+
+
+## Release certification V1
+Before release planning read [RELEASE_CERTIFICATION_README.md](RELEASE_CERTIFICATION_README.md). Preserve existing authorization and release holds; use exact delta evidence and existing execution infrastructure.
